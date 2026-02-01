@@ -1,0 +1,29 @@
+
+> linguistic@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./app/api/user/vocab/route.ts:5:1
+Module not found: Can't resolve '../models/WordForm'
+  3 | import connectDB from "@/lib/db";
+  4 | import { UserVocab } from "@/models/UserVocab";
+> 5 | import "../models/WordForm"; // Ensure model is registered
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export async function GET() {
+  8 |     try {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./app/api/user/vocab/route.ts:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

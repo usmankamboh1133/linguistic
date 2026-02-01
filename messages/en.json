@@ -1,0 +1,143 @@
+{
+  "common": {
+    "appName": "Qur'anic Linguistics Academy",
+    "search": "Search",
+    "login": "Log In",
+    "logout": "Log Out",
+    "signup": "Sign Up",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "noResults": "No results found"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "courses": "Courses",
+    "roots": "Root Explorer",
+    "morphology": "Morphology",
+    "syntax": "Syntax Lab",
+    "balaghah": "Rhetoric",
+    "quizzes": "Quizzes",
+    "vocabulary": "Vocabulary",
+    "notes": "Notes",
+    "admin": "Admin"
+  },
+  "landing": {
+    "hero": {
+      "title": "Learn Qur'anic Arabic Linguistics",
+      "subtitle": "From Root to Rhetoric",
+      "description": "Master the linguistic beauty of the Holy Quran through structured courses in morphology, syntax, and rhetoric.",
+      "cta": {
+        "start": "Start Learning",
+        "explore": "Explore Root Words",
+        "quiz": "Take Placement Quiz"
+      }
+    },
+    "features": {
+      "rootExplorer": {
+        "title": "Root Word Explorer",
+        "description": "Discover the semantic depth of Arabic roots and their derived forms in the Quran"
+      },
+      "morphology": {
+        "title": "Morphology Trainer",
+        "description": "Master word patterns, forms, and transformations through interactive drills"
+      },
+      "syntax": {
+        "title": "Syntax Lab",
+        "description": "Understand grammatical structures and relationships in Qur'anic verses"
+      },
+      "quizzes": {
+        "title": "Quiz Bank",
+        "description": "Test your knowledge with comprehensive quizzes across all linguistic topics"
+      },
+      "vocabulary": {
+        "title": "Smart Vocabulary",
+        "description": "Build lasting retention with spaced repetition and personalized review"
+      }
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "continueLesson": "Continue Learning",
+    "dailyGoal": "Daily Goal",
+    "streak": "day streak",
+    "progress": {
+      "rootsLearned": "Roots Learned",
+      "patternsMastered": "Patterns Mastered",
+      "syntaxAccuracy": "Syntax Accuracy",
+      "quizAverage": "Quiz Average"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "rootExplorer": "Explore Roots",
+      "todayFlashcards": "Today's Flashcards",
+      "reviewMistakes": "Review Mistakes"
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Log in to your account",
+    "loginButton": "Log In",
+    "signupTitle": "Create Your Account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signupLink": "Sign up",
+    "loginLink": "Log in"
+  },
+  "courses": {
+    "title": "Courses",
+    "all": "All Courses",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "lessons": "lessons",
+    "start": "Start Course",
+    "continue": "Continue",
+    "completed": "Completed"
+  },
+  "roots": {
+    "title": "Root Word Explorer",
+    "searchPlaceholder": "Search by Arabic root, English meaning, or derived word",
+    "saveRoot": "Save Root",
+    "practiceQuiz": "Practice Quiz",
+    "derivedForms": "Derived Forms",
+    "occurrences": "Occurrences in Quran",
+    "semanticTags": "Semantic Tags",
+    "pattern": "Pattern",
+    "transliteration": "Transliteration"
+  },
+  "quiz": {
+    "title": "Quizzes",
+    "practice": "Practice Mode",
+    "exam": "Exam Mode",
+    "start": "Start Quiz",
+    "submit": "Submit Quiz",
+    "score": "Your Score",
+    "review": "Review Answers",
+    "explanation": "Explanation",
+    "correctAnswer": "Correct Answer",
+    "yourAnswer": "Your Answer"
+  },
+  "vocabulary": {
+    "title": "My Vocabulary",
+    "savedWords": "Saved Words",
+    "weakWords": "Weak Words",
+    "studyFlashcards": "Study Flashcards",
+    "mastery": "Mastery",
+    "nextReview": "Next Review"
+  }
+}

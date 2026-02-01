@@ -1,0 +1,143 @@
+{
+    "common": {
+        "appName": "أكاديمية اللسانيات القرآنية",
+        "search": "بحث",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج",
+        "signup": "إنشاء حساب",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "create": "إنشاء",
+        "submit": "إرسال",
+        "back": "رجوع",
+        "next": "التالي",
+        "previous": "السابق",
+        "loading": "جارٍ التحميل...",
+        "noResults": "لا توجد نتائج"
+    },
+    "nav": {
+        "home": "الرئيسية",
+        "dashboard": "لوحة التحكم",
+        "courses": "الدورات",
+        "roots": "مستكشف الجذور",
+        "morphology": "الصرف",
+        "syntax": "مختبر النحو",
+        "balaghah": "البلاغة",
+        "quizzes": "الاختبارات",
+        "vocabulary": "المفردات",
+        "notes": "الملاحظات",
+        "admin": "الإدارة"
+    },
+    "landing": {
+        "hero": {
+            "title": "تعلّم لسانيات العربية القرآنية",
+            "subtitle": "من الجذر إلى البلاغة",
+            "description": "أتقن الجمال اللغوي للقرآن الكريم من خلال دورات منظمة في الصرف والنحو والبلاغة",
+            "cta": {
+                "start": "ابدأ التعلم",
+                "explore": "استكشف الجذور",
+                "quiz": "اختبار تحديد المستوى"
+            }
+        },
+        "features": {
+            "rootExplorer": {
+                "title": "مستكشف الجذور",
+                "description": "اكتشف العمق الدلالي للجذور العربية ومشتقاتها في القرآن"
+            },
+            "morphology": {
+                "title": "مدرب الصرف",
+                "description": "أتقن الأوزان والصيغ والتحولات من خلال تمارين تفاعلية"
+            },
+            "syntax": {
+                "title": "مختبر النحو",
+                "description": "افهم التراكيب النحوية والعلاقات في الآيات القرآنية"
+            },
+            "quizzes": {
+                "title": "بنك الاختبارات",
+                "description": "اختبر معرفتك باختبارات شاملة في جميع الموضوعات اللغوية"
+            },
+            "vocabulary": {
+                "title": "المفردات الذكية",
+                "description": "بناء ذاكرة دائمة مع التكرار المتباعد والمراجعة الشخصية"
+            }
+        }
+    },
+    "dashboard": {
+        "title": "لوحة التحكم",
+        "continueLesson": "متابعة التعلم",
+        "dailyGoal": "الهدف اليومي",
+        "streak": "سلسلة متواصلة",
+        "progress": {
+            "rootsLearned": "الجذور المستفادة",
+            "patternsMastered": "الأوزان المتقنة",
+            "syntaxAccuracy": "دقة النحو",
+            "quizAverage": "معدل الاختبارات"
+        },
+        "quickActions": {
+            "title": "إجراءات سريعة",
+            "rootExplorer": "استكشاف الجذور",
+            "todayFlashcards": "بطاقات اليوم",
+            "reviewMistakes": "مراجعة الأخطاء"
+        }
+    },
+    "auth": {
+        "loginTitle": "مرحباً بك مجدداً",
+        "loginSubtitle": "قم بتسجيل الدخول إلى حسابك",
+        "loginButton": "تسجيل الدخول",
+        "signupTitle": "إنشاء حساب جديد",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "name": "الاسم الكامل",
+        "confirmPassword": "تأكيد كلمة المرور",
+        "rememberMe": "تذكرني",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "noAccount": "ليس لديك حساب؟",
+        "hasAccount": "لديك حساب بالفعل؟",
+        "signupLink": "إنشاء حساب",
+        "loginLink": "تسجيل الدخول"
+    },
+    "courses": {
+        "title": "الدورات",
+        "all": "جميع الدورات",
+        "beginner": "مبتدئ",
+        "intermediate": "متوسط",
+        "advanced": "متقدم",
+        "lessons": "دروس",
+        "start": "بدء الدورة",
+        "continue": "متابعة",
+        "completed": "مكتمل"
+    },
+    "roots": {
+        "title": "مستكشف الجذور",
+        "searchPlaceholder": "ابحث بالجذر العربي أو المعنى بالإنجليزية أو الكلمة المشتقة",
+        "saveRoot": "حفظ الجذر",
+        "practiceQuiz": "اختبار تدريبي",
+        "derivedForms": "المشتقات",
+        "occurrences": "المواضع في القرآن",
+        "semanticTags": "الوسوم الدلالية",
+        "pattern": "الوزن",
+        "transliteration": "النقحرة"
+    },
+    "quiz": {
+        "title": "الاختبارات",
+        "practice": "وضع التدريب",
+        "exam": "وضع الامتحان",
+        "start": "بدء الاختبار",
+        "submit": "إرسال الاختبار",
+        "score": "درجتك",
+        "review": "مراجعة الإجابات",
+        "explanation": "الشرح",
+        "correctAnswer": "الإجابة الصحيحة",
+        "yourAnswer": "إجابتك"
+    },
+    "vocabulary": {
+        "title": "مفرداتي",
+        "savedWords": "الكلمات المحفوظة",
+        "weakWords": "الكلمات الضعيفة",
+        "studyFlashcards": "دراسة البطاقات",
+        "mastery": "الإتقان",
+        "nextReview": "المراجعة القادمة"
+    }
+}
